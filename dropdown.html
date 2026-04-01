@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Navbar</title>
+  <link rel="stylesheet" href="">
+  <style>
+
+    /* Reset default styles */
+/** {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}*/
+
+/* Navbar styling */
+.navbar {
+  background-color: #333;
+  padding: 10px 20px;
+}
+
+/* Navbar list */
+.nav-list {
+  list-style: none;
+  display: flex;
+}
+
+/* Navbar links */
+.nav-list li {
+  position: relative;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  display: block;
+}
+
+.nav-list a:hover {
+  background-color: #555;
+}
+
+/* Dropdown menu */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #444;
+  min-width: 180px;
+  top: 100%;
+  left: 0;
+  list-style: none;
+}
+
+/* Dropdown links */
+.dropdown-content li a {
+  padding: 10px;
+}
+
+/* Show dropdown */
+.show {
+  display: block;
+}
+
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <ul class="nav-list">
+    <li><a href="#">Home</a></li>
+
+    <li class="dropdown">
+      <a href="#" class="dropbtn" onclick="toggleDropdown()">Services ▾</a>
+      <ul class="dropdown-content" id="dropdownMenu">
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">App Development</a></li>
+        <li><a href="#">SEO</a></li>
+      </ul>
+    </li>
+
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+<script>
+
+    function toggleDropdown() {
+  const dropdown = document.getElementById("dropdownMenu");
+  dropdown.classList.toggle("show");
+}
+
+</script>
+</body>
+</html>
+
+
+
